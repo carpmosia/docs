@@ -11,8 +11,8 @@ The main goal of any pirate is gaining the biggest booty for the Pirate Charter.
 ## Distinction from other antags
 
 Distinctiveness is possibly the second most important aspect of an antag (right after fun of play). This chapter will discuss the Pirate's main differences from antags of similar nature.
-- Thief: although it may seem that they have a similar modus operandi, there is a major difference. Thieves are required to steal specific items, while Pirates are only concerned with amassing raw value. Leading to a completely different playstyle
-- Nukies: contrary to nukies, pirates are not required to harm station personnel, not only that the relatively weak arsenal makes it preferable for them to avoid escalation and instead make the station give up its resources through deception, intimidation, hostage taking or excessive pleading just to name a few
+- Thief: Although it may seem that they have a similar modus operandi, there is a major difference. Thieves are required to steal specific items, while Pirates are only concerned with amassing raw value. Leading to a completely different playstyle.
+- Nukies: Contrary to nukies, pirates are not required to harm station personnel, not only that the relatively weak arsenal makes it preferable for them to avoid escalation and instead make the station give up its resources through stealth, deception, intimidation, hostage taking and/or excessive pleading. Just to name a few.
 
 ## Ship
 
@@ -21,7 +21,7 @@ Prolly gonna model it after a 2d section of a wooden ship, with inspiration from
 The ship should contain:
 - rudimentary armory for a crew of 1-4 pirates, 
 - bar with a good selection of rum based drinks (grog, booger, crush depth etc.)
-- sell platform and terminal (no purchase)
+- defendable cargo hold
 
 ## Weapons
 
